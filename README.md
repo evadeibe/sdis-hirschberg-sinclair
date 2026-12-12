@@ -63,7 +63,7 @@ reproducibles), el control del tamaño y del orden de los IDs, los contadores y 
   salto y el procesamiento no consume tiempo, igual que las rondas síncronas de la fuente.
 * **Fases:** número de fases iniciadas (la fase más alta + 1).
 * **Corrección:** en cada ejecución se comprueba que exactamente un proceso se declara líder y que
-  es el de ID más alto. Las 35 ejecuciones y todo el barrido son correctos.
+  es el de ID más alto. Las 20 ejecuciones (4 configuraciones × 5) y las 90 del barrido son correctas.
 
 ## Resultados (`results/summary.md`)
 | Configuración | Mensajes (media ± sd) | Mín–máx | Msgs/nodo | Tiempo | Fases | Cota 8n⌈log n⌉−2n | Correctas |
