@@ -1,0 +1,5 @@
+config,n,order,runs,msgs_mean,msgs_std,msgs_min,msgs_max,msgs_per_node,time_mean,time_std,phases_mean,bound_msgs,bound_msgs_lynch,bound_time,correct_runs
+Baseline,8,random,5,84.2,5.4,76,89,10.53,22.0,0.0,4,176,256,22,5/5
+Scenario 1,16,random,5,207.8,10.0,192,218,12.99,46.0,0.0,5,480,640,46,5/5
+Scenario 2,8,ascending,5,64,0.0,64,64,8.0,22.0,0.0,4,176,256,22,5/5
+Extra: n=8 bitrev,8,bitrev,5,88,0.0,88,88,11.0,22.0,0.0,4,176,256,22,5/5

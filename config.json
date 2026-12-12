@@ -1,0 +1,14 @@
+{
+  "runs_per_config": 5,
+  "seeds": [1, 2, 3, 4, 5],
+  "delay": 1.0,
+  "jitter": 0.0,
+  "announce": false,
+  "configs": [
+    {"name": "Baseline",   "n": 8,  "order": "random",    "description": "8 nodes, random ID order"},
+    {"name": "Scenario 1", "n": 16, "order": "random",    "description": "16 nodes, random ID order"},
+    {"name": "Scenario 2", "n": 8,  "order": "ascending", "description": "8 nodes, IDs sorted clockwise (0..7)"}
+  ],
+  "extra_orders_n8": ["bitrev"],
+  "sweep": {"sizes": [4, 8, 16, 32, 64, 128], "orders": ["random", "ascending", "bitrev"]}
+}
